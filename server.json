@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.udansa/udansa-hub",
+  "title": "udansa Hub",
+  "description": "Plan dance courses and events, manage locations, rooms and teachers of your udansa Hub business.",
+  "version": "1.0.0",
+  "websiteUrl": "https://udansa-hub.com/en/docs/ai/mcp-server/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.udansa-hub.com/mcp"
+    }
+  ]
+}

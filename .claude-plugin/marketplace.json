@@ -1,0 +1,18 @@
+{
+  "name": "udansa",
+  "owner": {
+    "name": "udansa GmbH",
+    "email": "support@udansa.com"
+  },
+  "metadata": {
+    "description": "Plugins of udansa"
+  },
+  "plugins": [
+    {
+      "name": "udansa-hub",
+      "source": "./",
+      "description": "Plan dance courses and events, manage locations, rooms and teachers, and find gaps in your listings in udansa Hub.",
+      "version": "1.0.0"
+    }
+  ]
+}

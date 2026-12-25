@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "udansa-hub": {
+      "type": "http",
+      "url": "https://mcp.udansa-hub.com/mcp"
+    }
+  }
+}

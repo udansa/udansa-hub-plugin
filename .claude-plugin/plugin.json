@@ -1,0 +1,25 @@
+{
+  "name": "udansa-hub",
+  "displayName": "udansa Hub",
+  "version": "1.0.0",
+  "description": "Plan dance courses and events, manage locations, rooms and teachers, and find gaps in your listings in udansa Hub.",
+  "author": {
+    "name": "udansa GmbH",
+    "email": "support@udansa.com",
+    "url": "https://udansa-hub.com/en/"
+  },
+  "homepage": "https://udansa-hub.com/en/docs/ai/mcp-server/",
+  "repository": "https://github.com/udansa/udansa-hub-plugin",
+  "license": "MIT",
+  "keywords": [
+    "dance",
+    "dance school",
+    "courses",
+    "events",
+    "tickets",
+    "scheduling",
+    "salsa",
+    "studio management"
+  ],
+  "privacyPolicyUrl": "https://udansa-hub.com/en/privacy/"
+}
