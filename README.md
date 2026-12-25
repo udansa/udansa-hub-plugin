@@ -49,4 +49,4 @@ This repository is generated from the udansa Hub source; please report problems 
 
 ## License
 
-MIT for the skills, manifests and this text. The name and the logo of udansa are not part of the license.
+MIT for the skills, manifests and this text. The name and the logo of udansa are not part of the license, see [NOTICE](NOTICE).

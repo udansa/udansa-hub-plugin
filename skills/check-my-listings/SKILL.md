@@ -18,7 +18,7 @@ Find what keeps dancers from booking, and fix it with the user.
 - Missing `description`, `image_url`, `price`, `styles`, `level` or teacher. A course has no teacher only when `instructor_ids` and `instructor_id` are both empty: imported courses fill `instructor_id` alone. Events have `instructor_ids` only.
 - Descriptions that do not say who the course is for, what people learn and what to bring.
 - Two offers in the same room at the same time.
-- Few places left: compare `current_participants` with `max_participants`.
+- Free places: compare `current_participants` with `max_participants`. A course whose `status` is `full` has none, whatever the numbers say.
 
 ## Report
 
