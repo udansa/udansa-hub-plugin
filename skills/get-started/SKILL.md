@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Use when somebody connects udansa Hub for the first time, asks what the connection can do, or when a tool they expect is missing. Shows the linked dance business and useful first tasks.
+description: Use when somebody connects udansa Hub for the first time, asks what the connection can do or how something works in the hub, or when a tool they expect is missing. Shows the linked dance business and useful first tasks.
 ---
 
 # Get started with udansa Hub
@@ -15,6 +15,10 @@ Answer in the language of the user. Say "udansa" in lower case.
 2. Call `udansa_courses_list` and `udansa_events_list` with a small `limit` (for example 20) if these areas may be read.
 3. Tell the user in a few lines what you see: how many courses and events, the next dates, and what the user allowed you to change. No table of permissions, no internal names.
 4. Offer two or three tasks that fit what you saw, for example planning a course, adding an event with early-bird tickets, or checking the listings for gaps.
+
+## How something works in the hub
+
+Call `udansa_search_help` with the `question` in the user's words and its `language` (for example `en`). Leave out names and other personal data. Answer from the passages it returns and give the link of the page. If nothing fits, say so instead of guessing.
 
 ## What this connection cannot do
 

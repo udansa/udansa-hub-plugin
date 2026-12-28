@@ -12,7 +12,7 @@
       "name": "udansa-hub",
       "source": "./",
       "description": "Plan dance courses and events, manage locations, rooms and teachers, and find gaps in your listings in udansa Hub.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
