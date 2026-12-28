@@ -25,7 +25,7 @@ gemini extensions install https://github.com/udansa/udansa-hub-plugin
 
 **Any other MCP client**: add `https://mcp.udansa-hub.com/mcp` as a remote server.
 
-On first use the sign-in of udansa Hub opens. There you see which app asks, and you choose what it may read, change or delete. Deleting is off until you tick it.
+On first use the sign-in of udansa Hub opens. There you see which app asks, and you choose what it may read, change or delete. What the app asks for is already ticked, deleting included; "Everything except deleting" takes the delete rights away and ticks all others.
 
 ## Try this
 
@@ -33,6 +33,20 @@ On first use the sign-in of udansa Hub opens. There you see which app asks, and 
 - Plan a salsa beginners course, Tuesdays 19:30 to 20:30, eight weeks from March, in our big hall.
 - Check my courses and events for missing descriptions, prices and pictures.
 - How do I refund a ticket in udansa Hub?
+
+## Skills
+
+Your assistant loads these instructions by itself when a task fits. Where Claude supports skills from connectors, it also gets them from the connector alone, without this plugin.
+
+| Skill | For |
+| --- | --- |
+| `get-started` | The first look at your business and useful first tasks |
+| `plan-courses-and-events` | Courses, workshops, parties and festivals with rooms, teachers and ticket phases |
+| `manage-class-dates` | Cancelling, moving and adding single dates of a course |
+| `check-my-listings` | Finding gaps and outdated entries, and fixing them |
+| `read-utilisation` | How full courses and events are, and what to do first |
+| `products-and-promo-codes` | Shop products, stock and discount codes |
+| `improve-public-profile` | Texts, pictures and links of your public page |
 
 ## What it does with your data
 
