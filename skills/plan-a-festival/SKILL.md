@@ -32,7 +32,7 @@ A festival is one event with a programme: a list of items, each with a day, a ti
 
 ## Bookable workshops
 
-- `bookable: true` lets guests with a ticket book a place. `capacity` limits all places, `capacity_leader` and `capacity_follower` limit one role. Without a limit everybody gets a place.
+- `bookable: true` lets guests with a ticket book a place: on udansa.com with the link in their ticket mail, or in the udansa app. The app needs a version that shows the workshop programme, so for guests name the link in the mail first. `capacity` limits all places, `capacity_leader` and `capacity_follower` limit one role. Without a limit everybody gets a place.
 - This needs a plan with workshops. The answer `module_locked` means that the plan of the school does not include it: say so and save the items without `bookable`.
 - `waitlist` is on for a new bookable item. When a place becomes free, the next person moves up or is offered it by itself.
 - How many workshops a guest may book, and from when, is set in the hub under "Booking rules", not here.

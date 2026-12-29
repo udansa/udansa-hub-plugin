@@ -40,5 +40,5 @@ What you save here can be visible on udansa.com at once and people can book it. 
 
 - Read the record first, then send only the fields that change.
 - Before you change a date, a place or a price, remind the user that people may have booked already. This connection does not see bookings and informs nobody.
-- Cancelling an event that has sold tickets belongs in the hub, because refunds start there. Do not set `status` to `cancelled` for it.
+- Cancelling an event that has sold tickets belongs in the hub, because the user can only choose to refund the tickets there. Do not set `status` to `cancelled` for it.
 - Delete only what the user named, after a clear yes. A course or event with bookings answers `conflict`: explain it and leave it.
