@@ -24,7 +24,8 @@ Call `udansa_search_help` with the `question` in the user's words and its `langu
 
 Say so plainly instead of trying something else:
 
-- It has no bookings, customers, payments or invoices.
+- It hands out no bookings, customers, payments or invoices. These steps still reach booked places, so take each only after a clear yes: ending the places of a festival workshop, with the right to delete, and cancelling a class date, with the right to change. A cancelled date releases the places reserved for it and moves trial lessons to the next one.
+- It does not refund tickets. Setting an event to `cancelled` makes all its tickets invalid at the door and starts no refund. Once tickets are sold, the user cancels the event in the hub, where they can also choose to refund the tickets.
 - It does not create or start livestreams.
 - It cannot search courses of other schools.
 

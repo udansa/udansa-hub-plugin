@@ -42,6 +42,7 @@ Your assistant loads these instructions by itself when a task fits. Where Claude
 | --- | --- |
 | `get-started` | The first look at your business and useful first tasks |
 | `plan-courses-and-events` | Courses, workshops, parties and festivals with rooms, teachers and ticket phases |
+| `plan-a-festival` | The programme of a festival with many workshops, rooms and bookable places |
 | `manage-class-dates` | Cancelling, moving and adding single dates of a course |
 | `check-my-listings` | Finding gaps and outdated entries, and fixing them |
 | `read-utilisation` | How full courses and events are, and what to do first |
