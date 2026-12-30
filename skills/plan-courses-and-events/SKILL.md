@@ -34,11 +34,12 @@ What you save here can be visible on udansa.com at once and people can book it. 
 - Required: `name`, `start_datetime`, `end_datetime`, `category`.
 - Tickets with several prices go into `price_categories`; each category has `phases` with `name`, `price`, `sales_start` and an optional `sales_end`. Early bird is a phase, not a category.
 - `notes` of an event are public ("Good to know"). Never put internal remarks there.
-- A series of events, hidden ticket categories, access codes and instalments are set up in the hub, not here.
+- A series of events, hidden ticket categories and access codes are set up in the hub, not here.
+- Tickets cannot be paid in instalments. If an older event still has them switched on, the user switches them off in the event form in the hub.
 
 ## Changing and deleting
 
 - Read the record first, then send only the fields that change.
 - Before you change a date, a place or a price, remind the user that people may have booked already. This connection does not see bookings and informs nobody.
-- Cancelling an event that has sold tickets belongs in the hub, because the user can only choose to refund the tickets there. Do not set `status` to `cancelled` for it.
-- Delete only what the user named, after a clear yes. A course or event with bookings answers `conflict`: explain it and leave it.
+- An event somebody holds a ticket for, paid or free, is cancelled in the hub, because only there the user can choose to refund the tickets and to tell the guests. Setting `status` to `cancelled` answers `conflict` with the number of tickets. Pass that on and leave the event as it is.
+- Delete only what the user named, after a clear yes. A course or event with bookings answers `conflict`: explain it and leave it. So does a teacher with past lessons or corrected hours: offer to switch them off with `udansa_staff_update` and `is_active: false` instead.
